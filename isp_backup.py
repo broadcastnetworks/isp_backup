@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 isp_backup.py — Multi-Vendor Network Backup Tool  [build 2026-03-28]
-https://github.com/broadcstnetworks/isp-backup
+https://github.com/broadcastnetworks/isp-backup
 ═════════════════════════════════════════════════════════════════════════════
 
 Backs up Mikrotik (RouterOS API + FTP export) and Cisco/multi-vendor (SSH)
