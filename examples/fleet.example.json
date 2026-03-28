@@ -1,0 +1,12 @@
+{
+  "mikrotik": [
+    "192.168.88.1",
+    "10.0.0.1",
+    "10.0.0.2",
+    "10.0.0.3"
+  ],
+  "cisco": [
+    {"host": "10.0.0.10", "port": 22, "name": "core-sw01", "device_type": "cisco_ios"},
+    {"host": "10.0.0.11", "port": 22, "name": "dist-sw01", "device_type": "cisco_nxos"}
+  ]
+}

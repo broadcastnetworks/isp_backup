@@ -1,0 +1,11 @@
+{
+    "enabled":  true,
+    "host":     "smtp.example.com",
+    "port":     587,
+    "user":     "alerts@example.com",
+    "password": "your_smtp_password",
+    "from":     "alerts@example.com",
+    "to":       ["ops@example.com", "noc@example.com"],
+    "subject":  "Router Backup Report",
+    "timeout":  15
+}
